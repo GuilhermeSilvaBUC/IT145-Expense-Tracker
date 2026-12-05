@@ -91,7 +91,17 @@ Credits and Resources
 
 Screenshots
 
-The project screenshots demonstrate the main dashboard, adding an expense, and deleting an expense with automatic total updates.
+1. Main Dashboard – Total expenses of $280.00.
+
+![Main Dashboard](Screenshot%202026-12-04%20214952.png)
+
+2. Adding an Expense – Dinner added for $25.50, increasing the total to $305.50.
+
+![Adding an Expense](Screenshot%202026-12-04%20215041.png)
+
+3. Deleting an Expense – Gas expense of $45.00 removed, updating the total to $260.50.
+
+![Deleting an Expense](Screenshot%202026-12-04%20215132.png)
 
 GitHub Repository
 
