@@ -1,30 +1,21 @@
 Personal Expense Tracker
 
-IT145 – Introduction to Programming
-Lesson 15 – Capstone Proposal and First Build
+IT145 – Introduction to Programming  
+Lesson 16 – Final Project  
 Student: Guilherme Pereira
 
 Project Description
 
-The Personal Expense Tracker is a web application that allows users to record, organize, and monitor their daily expenses.
+The Personal Expense Tracker is a web application that helps users record, organize, and monitor their daily expenses in one place.
 
-Target Audience
-
-This application is designed primarily for my personal use and for students who want a simple way to manage their spending without using spreadsheets, notebooks, or complicated financial applications.
-
-Project Requirements
+Features
 
 - Add expenses with a description, amount, category, and date.
 - Display recorded expenses in an organized table.
-- Automatically calculate total expenses.
-- Allow users to delete expenses.
-- Store expense information in a SQLite database.
-
-Project Limitations
-
-- No automatic bank account or credit card connections.
-- No user registration or multiple user accounts.
-- No automatic currency conversion.
+- Automatically calculate and update total expenses.
+- Delete unwanted expense records.
+- Store expense information using a SQLite database.
+- Provide a simple and responsive user interface.
 
 Technologies Used
 
@@ -32,44 +23,76 @@ Technologies Used
 - Flask – Web framework and routes.
 - SQLite – Database management.
 - HTML – Website structure.
-- CSS – Website design and responsive layout.
-- JavaScript – Automatic date selection and deletion confirmation.
-- GitHub – Source code storage and version control.
+- CSS – Website design and layout.
+- JavaScript – Interactive website functionality.
 
-Expected Challenges
+Installation and Setup
 
-The most challenging part of this project is connecting Flask to SQLite and ensuring that expenses are correctly saved, displayed, and deleted. If I encounter difficulties, I will test each database operation separately and simplify the implementation when necessary.
+1. Install Python 3 and Git on your computer.
 
-First Build
+2. Open a terminal.
 
-The initial version includes a working Flask application, a styled dashboard, an expense form, SQLite integration, and automatic total calculations. The application also includes a delete function and JavaScript features.
+3. Clone the repository:
 
-First Obstacle
+git clone https://github.com/GuilhermeSilvaBUC/IT145-Expense-Tracker.git
 
-When I initially started the Flask application, the browser displayed an HTTP 502 error. I restarted the Flask server using the correct host and port configuration, and the application became accessible through GitHub Codespaces.
+4. Open the project folder:
 
-How to Run
+cd IT145-Expense-Tracker
 
-1. Download or clone the repository.
-2. Open the project folder in a terminal.
-3. Install the required dependencies:
+5. Install the required dependencies:
 
-   pip install -r requirements.txt
+python -m pip install -r requirements.txt
 
-4. Start the Flask application:
+6. Start the application:
 
-   python app.py
+python app.py
 
-5. Open the application on port 5000.
+7. Open your browser and visit:
 
-The SQLite database is created automatically when the application starts.
+http://127.0.0.1:5000
 
-Project Status
+Project Structure
 
-Lesson 15 first build completed. Further testing and improvements will be completed for the Lesson 16 final submission.
+- app.py – Main Flask application.
+- templates/index.html – Main website page.
+- static/style.css – Website styling.
+- static/script.js – JavaScript functionality.
+- expenses.db – SQLite database used to store expenses.
+- requirements.txt – Required Python dependencies.
+- README.md – Project documentation.
 
-Author
+Project Limitations
 
-Guilherme Pereira
-IT145 – Introduction to Programming
-2026
+The application does not include user registration, multiple user accounts, automatic bank connections, or currency conversion. These features were left out to keep the project simple and manageable within the available time.
+
+Future Improvements
+
+If I had another two weeks, I would add:
+
+- Monthly expense reports.
+- Charts showing expenses by category.
+- Options to edit existing expenses.
+- Monthly spending limits.
+- Export expense records to CSV.
+
+Project Development
+
+The original proposal focused on creating a simple application to manage personal expenses. The final version maintained the original goals and included improvements to the visual design, automatic date selection, and expense management. I focused on making the main features work correctly instead of adding unnecessary complexity.
+
+Credits and Resources
+
+- CS50 – Course materials and programming concepts: https://cs50.harvard.edu/x/
+- Python – https://docs.python.org/3/
+- Flask – https://flask.palletsprojects.com/
+- SQLite – https://www.sqlite.org/docs.html
+- MDN Web Docs – https://developer.mozilla.org/
+- ChatGPT – Assistance with Flask application structure, HTML, CSS, JavaScript, and debugging.
+
+Screenshots
+
+The project screenshots demonstrate the main dashboard, adding an expense, and deleting an expense with automatic total updates.
+
+GitHub Repository
+
+https://github.com/GuilhermeSilvaBUC/IT145-Expense-Tracker
